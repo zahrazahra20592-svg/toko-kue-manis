@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #ffe6f2;
+    color: #4a4a4a;
+}
+
+/* HEADER */
+header {
+    background-color: #ffb6d9;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #4a4a4a;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #ff5fa2;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* PRODUK */
+.judul-produk {
+    text-align: center;
+    color: #e60073;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px 50px;
+}
+
+.produk {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.produk img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.produk h3 {
+    color: #ff5fa2;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 40px 20px;
+    background: #ffccdd;
+}
+
+.about h2 {
+    color: #e60073;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ffb6d9;
+    color: white;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+}
